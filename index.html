@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="icon" href="sand-clock.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Welcome to the Ultimate Quiz Challenge!</h1>
+      <p>Test your knowledge and race against the clock.</p>
+      <div id="setup-screen">
+        <form>
+          <label>Select Category: </label>
+        <select id="category-select">
+          <option disabled selected value="">---select a category---</option>
+          <option value="science">science</option>
+          <option value="math">math</option>
+          <option value="history">history</option>
+        </select>
+
+        <label>Number of Questions: </label>
+        <input type="number" id="question-count" min="1" max="10" value="" required />
+      </div>
+      <a href="#" class="load-btn">Start Game</a>
+        </form>
+    </div>
+
+    <div id="quiz-screen" class="quiz-screen">
+      <div id="timer" class="timer">Time Left: </div>
+      <div id="question-box"></div>
+      <div id="choices-box"></div>
+    </div>
+
+    <div id="result-screen" class="hidden" >
+      <h2>Your Score: <span id="score"></span></h2>
+      <button onclick="window.location.href='index.html'">Restart</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
